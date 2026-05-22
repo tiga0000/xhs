@@ -1,7 +1,6 @@
 package com.xdd.xhs.auth.controller;
 
-import com.xdd.xhs.auth.domain.User;
-import com.xdd.xhs.framework.biz.operationlog.aspect.ApiOperationLog;
+import com.xdd.xhs.framework.starter.aspect.ApiOperationLog;
 import com.xdd.xhs.framwwork.common.response.Response;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PostMapping;

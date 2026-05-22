@@ -1,6 +1,6 @@
-package com.xdd.xhs.framework.biz.operationlog.config;
+package com.xdd.xhs.framework.starter.config;
 
-import com.xdd.xhs.framework.biz.operationlog.aspect.ApiOperationLogAspect;
+import com.xdd.xhs.framework.starter.aspect.ApiOperationLogAspect;
 import org.springframework.boot.autoconfigure.AutoConfiguration;
 import org.springframework.context.annotation.Bean;
 

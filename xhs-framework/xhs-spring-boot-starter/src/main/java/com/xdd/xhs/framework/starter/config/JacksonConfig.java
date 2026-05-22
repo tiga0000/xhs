@@ -1,4 +1,4 @@
-package com.xdd.xhs.auth.config;
+package com.xdd.xhs.framework.starter.config;
 
 import com.fasterxml.jackson.databind.DeserializationFeature;
 import com.fasterxml.jackson.databind.ObjectMapper;
@@ -14,6 +14,7 @@ import com.fasterxml.jackson.datatype.jsr310.ser.LocalTimeSerializer;
 import com.fasterxml.jackson.datatype.jsr310.ser.YearMonthSerializer;
 import com.xdd.xhs.framwwork.common.constant.DateConstants;
 import com.xdd.xhs.framwwork.common.util.JsonUtils;
+import org.springframework.boot.autoconfigure.AutoConfiguration;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 
@@ -21,10 +22,9 @@ import java.time.LocalDate;
 import java.time.LocalDateTime;
 import java.time.LocalTime;
 import java.time.YearMonth;
-import java.time.format.DateTimeFormatter;
 import java.util.TimeZone;
 
-@Configuration
+@AutoConfiguration
 public class JacksonConfig {
     @Bean
     public ObjectMapper objectMapper() {

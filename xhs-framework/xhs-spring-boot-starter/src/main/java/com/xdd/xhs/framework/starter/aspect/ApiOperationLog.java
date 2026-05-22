@@ -1,4 +1,4 @@
-package com.xdd.xhs.framework.biz.operationlog.aspect;
+package com.xdd.xhs.framework.starter.aspect;
 
 import java.lang.annotation.*;
 
