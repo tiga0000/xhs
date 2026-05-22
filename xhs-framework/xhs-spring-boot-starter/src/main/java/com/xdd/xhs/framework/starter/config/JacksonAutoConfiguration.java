@@ -16,7 +16,6 @@ import com.xdd.xhs.framwwork.common.constant.DateConstants;
 import com.xdd.xhs.framwwork.common.util.JsonUtils;
 import org.springframework.boot.autoconfigure.AutoConfiguration;
 import org.springframework.context.annotation.Bean;
-import org.springframework.context.annotation.Configuration;
 
 import java.time.LocalDate;
 import java.time.LocalDateTime;
@@ -25,7 +24,7 @@ import java.time.YearMonth;
 import java.util.TimeZone;
 
 @AutoConfiguration
-public class JacksonConfig {
+public class JacksonAutoConfiguration {
     @Bean
     public ObjectMapper objectMapper() {
         // 初始化一个 ObjectMapper 对象，用于自定义 Jackson 的行为

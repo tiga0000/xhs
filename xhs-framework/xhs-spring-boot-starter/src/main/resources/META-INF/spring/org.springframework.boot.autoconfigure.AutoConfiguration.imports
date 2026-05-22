@@ -1,2 +1,2 @@
 com.xdd.xhs.framework.starter.config.ApiOperationLogAutoConfiguration
-com.xdd.xhs.framework.starter.config.JacksonConfig
+com.xdd.xhs.framework.starter.config.JacksonAutoConfiguration
