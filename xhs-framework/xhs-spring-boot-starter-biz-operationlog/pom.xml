@@ -6,8 +6,6 @@
         <artifactId>xhs-framework</artifactId>
         <version>${revision}</version>
     </parent>
-
-    <groupId>com.xdd.framework.biz.operationlog</groupId>
     <artifactId>xhs-spring-boot-starter-biz-operationlog</artifactId>
     <packaging>jar</packaging>
 
@@ -20,7 +18,7 @@
 
     <dependencies>
         <dependency>
-            <groupId>org.xdd.xhs.framework</groupId>
+            <groupId>com.xdd.xhs.framework</groupId>
             <artifactId>xhs-common</artifactId>
             <version>${revision}</version>
         </dependency>

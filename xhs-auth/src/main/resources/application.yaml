@@ -1,0 +1,9 @@
+spring:
+  application:
+  name: xhs-auth
+  profiles:
+    active: dev # 默认激活 dev 本地开发环境
+
+server:
+  port: 8080 # 项目启动的端口
+

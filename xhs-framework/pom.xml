@@ -3,7 +3,7 @@
     <modelVersion>4.0.0</modelVersion>
     <!-- 指定父项目 -->
     <parent>
-        <groupId>com.xdd</groupId>
+        <groupId>com.xdd.xhs</groupId>
         <artifactId>xhs</artifactId>
         <version>${revision}</version>
     </parent>
