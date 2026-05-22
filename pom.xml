@@ -21,7 +21,6 @@
         <!-- 认证服务 -->
         <module>xhs-auth</module>
         <module>xhs-framework</module>
-        <module>xhs-framework/xhs-common</module>
     </modules>
 
     <properties>
