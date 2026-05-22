@@ -9,7 +9,6 @@ public @interface ApiOperationLog {
     /**
      * API 功能描述
      *
-     * @return
      */
     String description() default "";
 

@@ -1,5 +1,7 @@
 package com.xdd.xhs.auth;
 
+import com.xdd.xhs.auth.domain.User;
+import com.xdd.xhs.auth.mapper.UserMapper;
 import com.xdd.xhs.framwwork.common.util.JsonUtils;
 import jakarta.annotation.Resource;
 import lombok.extern.slf4j.Slf4j;

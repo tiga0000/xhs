@@ -1,6 +1,6 @@
 spring:
   application:
-  name: xhs-auth
+    name: xhs-auth
   profiles:
     active: dev # 默认激活 dev 本地开发环境
 
