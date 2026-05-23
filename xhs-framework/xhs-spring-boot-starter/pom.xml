@@ -9,7 +9,7 @@
     <artifactId>xhs-spring-boot-starter</artifactId>
     <packaging>jar</packaging>
 
-    <name>xhs-spring-boot-starter-biz-operationlog</name>
+    <name>xhs-spring-boot-starter</name>
     <url>https://maven.apache.org</url>
 
     <properties>
