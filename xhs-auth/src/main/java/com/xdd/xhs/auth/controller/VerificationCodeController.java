@@ -1,0 +1,26 @@
+package com.xdd.xhs.auth.controller;
+
+import com.xdd.xhs.auth.modal.vo.verificationcode.SendVerificationCodeReqVO;
+import com.xdd.xhs.auth.service.VerificationCodeService;
+import com.xdd.xhs.framework.starter.aspect.ApiOperationLog;
+import com.xdd.xhs.framwwork.common.response.Response;
+import jakarta.annotation.Resource;
+import lombok.extern.slf4j.Slf4j;
+import org.springframework.validation.annotation.Validated;
+import org.springframework.web.bind.annotation.PostMapping;
+import org.springframework.web.bind.annotation.RequestBody;
+import org.springframework.web.bind.annotation.RestController;
+
+@RestController
+@Slf4j
+public class VerificationCodeController {
+
+    @Resource
+    private VerificationCodeService verificationCodeService;
+
+    @PostMapping("/verification/code/send")
+    @ApiOperationLog(description = "发送短信验证码")
+    public Response<?> send(@Validated @RequestBody SendVerificationCodeReqVO sendVerificationCodeReqVO) {
+        return verificationCodeService.send(sendVerificationCodeReqVO);
+    }
+}

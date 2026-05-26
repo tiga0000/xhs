@@ -24,8 +24,21 @@ public class Response<T> implements Serializable {
         return response;
     }
 
+    public static <T> Response<T> success(String message) {
+        Response<T> response = new Response<>();
+        response.setMessage(message);
+        return response;
+    }
+
     public static <T> Response<T> success(T data) {
         Response<T> response = new Response<>();
+        response.setData(data);
+        return response;
+    }
+
+    public static <T> Response<T> success(String message, T data) {
+        Response<T> response = new Response<>();
+        response.setMessage(message);
         response.setData(data);
         return response;
     }

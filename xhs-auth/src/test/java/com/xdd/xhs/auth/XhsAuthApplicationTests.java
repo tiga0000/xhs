@@ -22,7 +22,7 @@ class XhsAuthApplicationTests {
     @Test
     void testInsert() {
         User userDO = User.builder()
-                .username("犬小哈")
+                .nickname("犬小哈")
                 .createTime(LocalDateTime.now())
                 .updateTime(LocalDateTime.now())
                 .build();
